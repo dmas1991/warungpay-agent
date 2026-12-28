@@ -1,0 +1,22 @@
+{
+  "name": "warungpay-agent",
+  "version": "1.0.0",
+  "description": "Payment-gated warung stock API on Stellar testnet: an AI buyer agent pays HTTP 402 micropayments in XLM within owner-set budget guardrails.",
+  "main": "src/server.js",
+  "scripts": {
+    "setup": "node src/setup.js",
+    "server": "node src/server.js",
+    "agent": "node src/agent.js",
+    "demo": "node src/demo.js",
+    "test": "node test/e2e.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

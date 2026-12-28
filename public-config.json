@@ -1,0 +1,15 @@
+{
+  "network": "stellar-testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "server_account": "GBI3FUC2DHJ6RXYFN5ON3VT5CGB7MZA3FCT6APS6Q3SMUKFUWEIRRXNQ",
+  "agent_account": "GDLCXN3ZZ66ZAWPLJ4UFTYCY4M6A3EUCAYXYHHL6O72NE7YNS3VPM7O4",
+  "server_funding_tx": "4d59412dde4ef51e01dfd5b2ebb6dde59cbfbc3a86d8695a4413ec982b206c51",
+  "agent_funding_tx": "7df073b8d53aaa2a74ee4f003fa616c83fa25f0d277f56874c237316c28612e5",
+  "example_payment_txs": [
+    "d33e97550e39c94ff54abe268bf5f6ec2a3cca6b4c9747015fea07f6080b0d4e",
+    "46cc56bff859ec74c113c66247604d6f1bfbfc1222ab16dc4e9a6e2b6f8aacd7",
+    "90ddb0e60568417424b57f5b3ab5a0cbd64fa150c260384c1ea91a86441373ea",
+    "e34c608e7e45233fa89aee13f3a718e67ae60cae6ad4b4e331d2280aaf301f59",
+    "70ead032a383bcb36acb162859cd7bbea710fbdc9f95ac77a9bac3ee0db2a1dc"
+  ]
+}
